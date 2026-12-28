@@ -3,126 +3,151 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tabligh Akbar Sambut Ramadhan 1448 H - Masjid Istiqlal</title>
-<meta name="description" content="Undangan Tabligh Akbar Sambut Ramadhan 1448 H bersama Ustadz Abdul Somad & KH. Naspi Arsyad, Lc. Sabtu, 6 Februari 2027 di Masjid Istiqlal Jakarta.">
+<title>Undangan Tabligh Akbar Sambut Ramadhan 1448 H</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Georgia,serif;background:#fdfaf2;color:#3d2c07;text-align:center;overflow-x:hidden}
-.hero{position:relative;background:linear-gradient(180deg,#3d2c07,#7a5c12);color:#fff;padding:60px 20px 50px;overflow:hidden}
-.star{position:absolute;color:#ffd968;animation:twinkle 1.8s infinite alternate}
-@keyframes twinkle{from{opacity:.2;transform:scale(.7)}to{opacity:1;transform:scale(1.3)}}
-.badge{display:inline-block;background:#c9a13b;padding:6px 22px;border-radius:999px;letter-spacing:2px;font-size:13px;animation:float 3s ease-in-out infinite}
-h1{font-size:54px;line-height:1.05;margin:18px 0 8px;background:linear-gradient(90deg,#fff,#ffd968,#fff);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 3s linear infinite}
-@keyframes shine{to{background-position:200%}}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-.moon{font-size:54px;display:block;animation:float 3.5s ease-in-out infinite}
-.sub{color:#ffd968;letter-spacing:3px;font-weight:bold}
-.tema{font-style:italic;margin-top:14px;color:#f5e6bd}
-.marquee{background:#c9a13b;color:#fff;padding:10px;white-space:nowrap;overflow:hidden;font-weight:bold}
-.marquee span{display:inline-block;animation:jalan 18s linear infinite}
-@keyframes jalan{from{transform:translateX(100vw)}to{transform:translateX(-100%)}}
-section{max-width:680px;margin:auto;padding:36px 20px}
-.reveal{opacity:0;transform:translateY(40px);transition:all .8s ease}
+body{font-family:Arial,sans-serif;background:#f7f2e3;color:#222;text-align:center;overflow-x:hidden}
+.page{max-width:520px;margin:auto;position:relative}
+/* COVER */
+.cover{background:linear-gradient(rgba(62,45,5,.88),rgba(62,45,5,.78)),url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Istiqlal_Mosque_Jakarta.jpg/1024px-Istiqlal_Mosque_Jakarta.jpg') center/cover;color:#fff;padding:34px 16px 0;overflow:hidden}
+.badge{display:inline-block;background:linear-gradient(#e3c26a,#c9a13b);color:#fff;font-family:Georgia,serif;font-size:22px;padding:6px 42px;border-radius:10px;animation:float 3s ease-in-out infinite}
+.cover h1{font-family:Georgia,serif;font-size:64px;line-height:.95;letter-spacing:1px;margin:14px 0 6px;text-shadow:0 3px 10px rgba(0,0,0,.4)}
+.cover .sub{color:#ffd21f;font-weight:bold;letter-spacing:1px;font-size:17px}
+.fotos{display:flex;justify-content:center;align-items:flex-end;margin-top:18px}
+.fotos img{width:50%;height:230px;object-fit:contain;object-position:bottom;animation:melayang 3s ease-in-out infinite;filter:drop-shadow(0 12px 10px rgba(0,0,0,.35))}
+.fotos img:last-child{animation-delay:1.5s}
+@keyframes melayang{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.nameplate{display:flex;background:linear-gradient(#fff8df,#f3dfae);border:3px solid #c9a13b;border-radius:12px;color:#6d5205;font-family:Georgia,serif;font-weight:bold;font-size:14px;margin:-8px 4px 0;position:relative;z-index:2}
+.nameplate div{flex:1;padding:12px 6px}
+.nameplate div:first-child{border-right:2px solid #c9a13b}
+.goldline{height:10px;background:linear-gradient(90deg,#8a6d1c,#e3c26a,#8a6d1c);margin-top:18px}
+/* KEPADA YTH */
+.kepada{background:#fbf7ea;padding:34px 24px 40px;background-image:radial-gradient(#e8d9a8 1px,transparent 1px);background-size:22px 22px}
+.kepada p{font-weight:bold;line-height:1.5}
+.kotak-nama{background:#fff;border:3px solid #111;border-radius:14px;min-height:92px;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:bold;padding:16px;margin:18px 8px}
+.kepada small{font-size:14px;line-height:1.5;display:block}
+.btn{display:inline-block;background:#c9a13b;color:#fff;text-decoration:none;padding:13px 30px;border-radius:999px;font-weight:bold;margin:18px 5px 0;animation:pulse 1.8s infinite}
+.btn.wa{background:#25d366}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(201,161,59,.5)}70%{box-shadow:0 0 0 15px transparent}100%{box-shadow:0 0 0 0 transparent}}
+/* HALAMAN ISI */
+.isi{background:#fbf7ea;padding:28px 18px 46px}
+.frame{border:3px dotted #999;border-radius:26px;padding:38px 22px 30px;position:relative}
+.pill{position:absolute;top:-24px;left:50%;transform:translateX(-50%);background:linear-gradient(#e3c26a,#c9a13b);color:#fff;font-family:Georgia,serif;font-size:24px;padding:7px 38px;border-radius:999px;white-space:nowrap}
+.bismillah{font-size:34px;margin:8px 0 22px}
+.kiri{text-align:left;font-size:17px;line-height:1.55}
+table{width:100%;text-align:left;font-size:18px;line-height:1.5;margin:20px 0}
+td{vertical-align:top;padding:3px 0}
+td:first-child{font-weight:bold;width:38%}
+.panitia{font-weight:bold;font-size:13px;margin-top:26px;text-align:left}
+.ttd{display:flex;justify-content:space-between;gap:10px;margin-top:56px;font-size:13px}
+.ttd b{text-decoration:underline}
+/* SUSUNAN ACARA */
+.acara h2{font-family:Georgia,serif;color:#8a6d1c;font-size:48px;line-height:1.05;margin-top:16px}
+.acara .sub2{display:inline-block;background:#8a6d1c;color:#fff;font-weight:bold;padding:5px 18px;border-radius:6px;margin:10px 0 4px}
+.acara .list{font-size:19px;line-height:1.9;padding:18px 6px}
+.acara .emas{color:#8a6d1c;font-weight:bold;font-size:21px;line-height:1.4}
+/* TEMA */
+.tema{background:#fbf7ea;padding:50px 30px 60px;border-left:34px solid #8a6d1c;border-right:34px solid #8a6d1c}
+.tema .mandala{font-size:64px;color:#c9a13b;animation:putar 14s linear infinite;display:inline-block}
+@keyframes putar{to{transform:rotate(360deg)}}
+.tema h2{font-family:Georgia,serif;color:#8a6d1c;font-size:44px;line-height:1.25;margin:22px 0;text-transform:uppercase}
+.reveal{opacity:0;transform:translateY(36px);transition:all .8s ease}
 .reveal.show{opacity:1;transform:none}
-.card{background:#fff;border:2px dotted #c9a13b;border-radius:18px;padding:28px 20px;margin:18px 0;box-shadow:0 8px 24px rgba(0,0,0,.06)}
-#countdown{display:flex;gap:10px;justify-content:center;margin:22px 0}
-#countdown div{background:#7a5c12;color:#fff;border-radius:12px;padding:14px;width:74px}
-#countdown b{font-size:28px;display:block}
-.foto-wrap{display:flex;gap:18px;justify-content:center;align-items:flex-end;flex-wrap:wrap;margin:26px 0}
-.foto{width:170px}
-.foto img{width:170px;height:190px;object-fit:contain;animation:melayang 3s ease-in-out infinite;filter:drop-shadow(0 16px 14px rgba(0,0,0,.28))}
-.foto.bulat img{object-fit:cover;border-radius:50%;border:4px solid #c9a13b;height:170px}
-.foto:nth-child(2) img{animation-delay:1.5s}
-.foto p{font-size:13px;font-weight:bold;color:#7a5c12;margin-top:10px;line-height:1.4}
-@keyframes melayang{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-16px) rotate(1deg)}}
 .shooting{position:fixed;top:-10px;width:3px;height:3px;background:#fff;border-radius:50%;box-shadow:0 0 10px 3px #ffd968;z-index:999;pointer-events:none;animation:jatuh linear forwards}
 .shooting::after{content:'';position:absolute;right:3px;top:1px;width:90px;height:2px;background:linear-gradient(90deg,transparent,#ffd968)}
 @keyframes jatuh{to{transform:translate(-45vw,75vh);opacity:0}}
-.btn{display:inline-block;background:#c9a13b;color:#fff;text-decoration:none;padding:14px 28px;border-radius:999px;font-weight:bold;margin:6px;animation:pulse 1.8s infinite}
-.btn.wa{background:#25d366}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(201,161,59,.5)}70%{box-shadow:0 0 0 16px transparent}100%{box-shadow:0 0 0 0 transparent}}
-ol{text-align:left;line-height:2;max-width:430px;margin:auto}
-footer{padding:30px 20px 50px;color:#7a5c12}
-@media(max-width:480px){h1{font-size:40px}.foto,.foto img{width:140px}}
+#countdown{display:flex;gap:8px;justify-content:center;margin-top:20px}
+#countdown div{background:#8a6d1c;color:#fff;border-radius:10px;padding:10px;width:66px;font-size:12px}
+#countdown b{font-size:24px;display:block}
 </style>
 </head>
 <body>
+<div class="page">
 
-<header class="hero" id="hero">
-  <span class="moon">🌙</span>
-  <span class="badge">UNDANGAN</span>
-  <h1>TABLIGH<br>AKBAR</h1>
-  <p class="sub">SAMBUT RAMADHAN 1448 H</p>
-  <p class="tema">"Merajut Ukhuwah, Indonesia Berkah"</p>
-</header>
-
-<div class="marquee"><span>✨ Sabtu, 06 Februari 2027 &nbsp;•&nbsp; 08.30 - 11.30 WIB &nbsp;•&nbsp; Masjid Istiqlal Jakarta &nbsp;•&nbsp; Bersama Ustadz Abdul Somad &amp; KH. Naspi Arsyad, Lc ✨</span></div>
-
-<section>
-  <p class="reveal">Dengan hormat mengundang Bapak/Ibu/Saudara(i) untuk menghadiri Tabligh Akbar Sambut Ramadhan 1448 H</p>
-
-  <div id="countdown" class="reveal">
-    <div><b id="d">0</b>Hari</div><div><b id="h">0</b>Jam</div>
-    <div><b id="m">0</b>Menit</div><div><b id="s">0</b>Detik</div>
-  </div>
-
-  <div class="card reveal">
-    <p>🗓️ <b>Sabtu, 06 Februari 2027</b><br>29 Sya'ban 1448 H</p><br>
-    <p>🕣 <b>Pukul 08.30 s.d 11.30 WIB</b></p><br>
-    <p>🕌 <b>Masjid Istiqlal Jakarta</b></p>
-  </div>
-
-  <div class="reveal">
-    <h2>Bersama</h2>
-    <div class="foto-wrap">
-      <figure class="foto bulat">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Abdul_Somad_Tausiah_di_Lapas_Pontianak_2022_%28cropped%29.jpg/500px-Abdul_Somad_Tausiah_di_Lapas_Pontianak_2022_%28cropped%29.jpg" alt="Ustadz Abdul Somad">
-        <p>Prof. H. Abdul Somad Batubara, Lc., D.E.S.A., Ph.D.</p>
-      </figure>
-      <figure class="foto">
-        <img src="naspi-arsyad-transparan.png" alt="KH. Naspi Arsyad">
-        <p>KH. Naspi Arsyad, Lc.</p>
-      </figure>
+  <!-- HALAMAN 1 : COVER -->
+  <header class="cover">
+    <span class="badge">Undangan</span>
+    <h1>TABLIGH<br>AKBAR</h1>
+    <p class="sub">SAMBUT RAMADHAN 1448 H</p>
+    <div class="fotos">
+      <img src="abdul-somad-transparan.png" alt="Prof. H. Abdul Somad">
+      <img src="naspi-arsyad-transparan.png" alt="KH. Naspi Arsyad">
     </div>
-  </div>
+    <div class="nameplate">
+      <div>Prof. H. Abdul Somad<br>Batubara, Lc., D.E.S.A., Ph.D.</div>
+      <div>KH. Naspi Arsyad, Lc.</div>
+    </div>
+    <div class="goldline"></div>
+  </header>
 
-  <div class="card reveal">
-    <h2 style="margin-bottom:14px">Susunan Acara</h2>
-    <ol>
-      <li>Registrasi &amp; Kedatangan Jamaah</li>
-      <li>Pembukaan</li>
-      <li>Pembacaan Ayat Suci Al Qur'an</li>
-      <li><b>Penugasan Da'i Ramadhan</b></li>
-      <li>Sambutan Tokoh &amp; Pejabat</li>
-      <li>Tabligh Akbar bersama <b>Ustadz Abdul Somad &amp; KH. Naspi Arsyad, Lc</b></li>
-      <li>Penutup</li>
-    </ol>
-  </div>
+  <section class="kepada">
+    <p>kepada Yth.<br>Bapak/Ibu/Saudara/i</p>
+    <div class="kotak-nama" id="namaTamu">Bapak/Ibu/Saudara/i</div>
+    <small>Mohon maaf apabila ada kesalahan<br>penulisan nama dan gelar</small>
+    <div id="countdown">
+      <div><b id="d">0</b>Hari</div><div><b id="h">0</b>Jam</div>
+      <div><b id="m">0</b>Menit</div><div><b id="s">0</b>Detik</div>
+    </div>
+    <a class="btn" href="#undangan">Buka Undangan</a>
+  </section>
 
-  <div class="reveal">
-    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Masjid+Istiqlal+Jakarta" target="_blank">📍 Lihat Lokasi</a>
-    <a class="btn wa" href="https://wa.me/?text=Undangan%20Tabligh%20Akbar%20Sambut%20Ramadhan%201448%20H%2C%20Sabtu%206%20Februari%202027%20di%20Masjid%20Istiqlal%20Jakarta" target="_blank">Bagikan ke WhatsApp</a>
-  </div>
-</section>
+  <!-- HALAMAN 2 : UNDANGAN -->
+  <section class="isi reveal" id="undangan">
+    <div class="frame">
+      <span class="pill">UNDANGAN</span>
+      <p class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+      <p class="kiri">Dengan hormat mengundang Bapak/Ibu/Saudara(i) untuk menghadiri acara <b>Tabligh Akbar Sambut Ramadhan 1448 H</b> yang akan dilaksanakan pada :</p>
+      <table>
+        <tr><td>Hari / Tanggal</td><td>: <b>Sabtu, 06 Februari 2027<br>&nbsp;&nbsp;29 Sya'ban 1448 H</b></td></tr>
+        <tr><td>Waktu</td><td>: <b>Pukul 08.30 s.d 11.30 WIB</b></td></tr>
+        <tr><td>Tempat</td><td>: <b>Masjid Istiqlal Jakarta</b></td></tr>
+      </table>
+      <p class="kiri">Demikian undangan ini kami sampaikan atas perhatian dan kehadirannya kami ucapkan <b><i>Jazakallahu Khairan.</i></b></p>
+      <p class="panitia">PANITIA ACARA TABLIGH AKBAR SAMBUT RAMADHAN 1448 H</p>
+      <div class="ttd">
+        <div><b>SUHARDI SUKIMAN, S.TH.I., M.PD.</b><br>Ketua Panitia</div>
+        <div><b>ADE SYARIFUL ALLAM, S.SOS., M.E</b><br>Sekretaris</div>
+      </div>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Masjid+Istiqlal+Jakarta" target="_blank">📍 Lihat Lokasi</a>
+      <a class="btn wa" href="https://wa.me/?text=Undangan%20Tabligh%20Akbar%20Sambut%20Ramadhan%201448%20H%2C%20Sabtu%206%20Februari%202027%20di%20Masjid%20Istiqlal%20Jakarta" target="_blank">Bagikan</a>
+    </div>
+  </section>
 
-<footer class="reveal">
-  <p>Demikian undangan ini kami sampaikan, atas perhatian dan kehadirannya kami ucapkan <i>Jazakallahu Khairan</i>.</p><br>
-  <p><b>PANITIA ACARA TABLIGH AKBAR<br>SAMBUT RAMADHAN 1448 H</b></p><br>
-  <p>SUHARDI SUKIMAN, S.TH.I., M.PD.<br><small>Ketua Panitia</small></p><br>
-  <p>ADE SYARIFUL ALLAM, S.SOS., M.E<br><small>Sekretaris</small></p>
-</footer>
+  <!-- HALAMAN 3 : SUSUNAN ACARA -->
+  <section class="isi acara reveal">
+    <div class="frame" style="border:none;padding-top:10px">
+      <span class="pill">SUSUNAN ACARA</span>
+      <h2>TABLIGH<br>AKBAR</h2>
+      <span class="sub2">SAMBUT RAMADHAN 1448 H</span>
+      <div class="frame" style="margin-top:22px">
+        <div class="list">
+          Registrasi &amp; Kedatangan Jamaah<br>
+          Pembukaan<br>
+          Pembacaan Ayat Suci Al Qur'an<br>
+          <b>Penugasan Da'i Ramadhan</b><br>
+          Sambutan Tokoh &amp; Pejabat<br>
+          Tabligh Akbar bersama<br>
+          <span class="emas">Ustadz Abdul Somad<br>&amp; KH. Naspi Arsyad, Lc</span><br>
+          Penutup
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <!-- HALAMAN 4 : TEMA -->
+  <section class="tema reveal">
+    <span class="mandala">✿</span>
+    <h2>Merajut<br>Ukhuwah,<br>Indonesia<br>Berkah</h2>
+    <span class="mandala">✿</span>
+  </section>
+
+</div>
 <script>
-// bintang berkelip di header
-for(let i=0;i<35;i++){
-  let s=document.createElement('span');
-  s.className='star'; s.textContent='✦';
-  s.style.left=Math.random()*100+'%';
-  s.style.top=Math.random()*100+'%';
-  s.style.animationDelay=Math.random()*2+'s';
-  document.getElementById('hero').appendChild(s);
-}
-// efek bintang jatuh
+// nama tamu dari link: ?to=Nama+Tamu
+let to=new URLSearchParams(location.search).get('to');
+if(to) document.getElementById('namaTamu').textContent=to;
+// bintang jatuh
 function bintangJatuh(){
   let b=document.createElement('div');
   b.className='shooting';
@@ -131,19 +156,18 @@ function bintangJatuh(){
   document.body.appendChild(b);
   setTimeout(()=>b.remove(),2600);
 }
-setInterval(bintangJatuh,900);
-bintangJatuh();
-// animasi muncul saat scroll
+setInterval(bintangJatuh,900); bintangJatuh();
+// animasi scroll
 let obs=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('show')));
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
 // countdown
 const target=new Date('2027-02-06T08:30:00+07:00');
 function hitung(){
   let diff=Math.max(0,target-new Date());
-  document.getElementById('d').textContent=Math.floor(diff/864e5);
-  document.getElementById('h').textContent=Math.floor(diff/36e5)%24;
-  document.getElementById('m').textContent=Math.floor(diff/6e4)%60;
-  document.getElementById('s').textContent=Math.floor(diff/1e3)%60;
+  d.textContent=Math.floor(diff/864e5);
+  h.textContent=Math.floor(diff/36e5)%24;
+  m.textContent=Math.floor(diff/6e4)%60;
+  s.textContent=Math.floor(diff/1e3)%60;
 }
 hitung(); setInterval(hitung,1000);
 </script>
